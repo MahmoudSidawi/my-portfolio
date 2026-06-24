@@ -1,5 +1,3 @@
-import React from 'react';
-
 function ProjectCard({ name, date, description, technologies, githubLink, liveLink }) {
   return (
     <div className="project-card">

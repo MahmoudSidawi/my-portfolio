@@ -1,5 +1,3 @@
-import React from 'react';
-
 function Skills() {
   const technicalSkills = [
     'Component-based Frontend Development',

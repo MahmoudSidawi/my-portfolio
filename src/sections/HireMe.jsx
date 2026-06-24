@@ -1,5 +1,3 @@
-import React from 'react';
-
 function HireMe() {
   const values = [
     {
